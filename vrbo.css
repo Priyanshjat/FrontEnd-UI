@@ -1,0 +1,675 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    /* border: 2px solid yellow; */
+    /* background-color: bisque; */
+    
+
+}
+
+header {
+    /* border: 2px solid rgb(43, 255, 0); */
+    width: 100%;
+    height: 65%;
+}
+
+.nav {
+    width: 100%;
+    /* border: 2px solid red; */
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav img {
+    width: 80px;
+    height: 30px;
+}
+
+.nav ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+
+}
+
+#btn {
+    padding: 5px 15px;
+    border: .5px solid black;
+    border-radius: 20px;
+    color: #1668e3;
+
+}
+
+#btn:hover {
+    background-color: rgb(212, 232, 225);
+}
+
+.hero {
+    /* background-color: #1668e3; */
+    /* padding: 10px 0px 10px 0px; */
+    width: 100%;
+    height: 350px;
+    background-image: url(./HERO.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* display: flex;
+    align-items: center;
+    justify-content: center;  */
+}
+
+#hero-heading {
+    /* border: 3px solid black; */
+    height: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#hero-heading h1 {
+    color: white;
+}
+
+
+#input-whole {
+    /* border: 2px solid red; */
+    width: 100%;
+    height: 25%;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#input-section {
+    /* border: 3px solid green; */
+    height: 80px;
+    width: 85%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 20px;
+}
+
+#inputs {
+    width: 100%;
+    height: 100%;
+    /* border: 2px solid yellow; */
+    border-radius: 21px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+input{
+    width: 29%;
+    height: 70%;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+#inputs button{
+    color: white;
+    background-color: #1668e3;
+    padding: 10px;
+    border-radius: 30px;
+    border: none;
+}
+
+main{
+    width: 100%;
+    min-height: 100vh;
+    /* border: 2px solid red; */
+    
+}
+
+#container{
+    width: 100%;
+    height: 15%;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    padding: 10px;
+}
+#main-heading{
+    height: 100%;
+    width: 87%;
+    padding: 10px;
+    border-radius: 15px;
+    /* border: 2px solid red; */
+    background-color: #191e3b;
+    display: flex;
+    align-items: center;
+   justify-content: space-between;
+   
+
+}
+
+#main-heading img{
+    height: 45px;
+    width: 45px;
+}
+
+#first{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;   /* small space only */
+}
+
+#first h4{
+    color: white;
+}
+
+#last{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;   /* small space between buttons */
+}
+
+.button1{
+    background-color: #1668e3;
+    padding: 7px;
+    border-radius: 12px;
+    color: white;
+    border: none;
+}
+
+.button2{
+    background-color: #191e3b00;
+    padding: 7px;
+    border-radius: 12px;
+    color: white;
+    border: none;
+}
+
+#menu{
+    /* background-color: #1668e3; */
+    padding: 10px;
+    
+}
+
+#browse{ 
+    width: 100%;
+    
+  /* border: 2px solid black; */
+  /* display: flex;
+   align-items: center;
+   justify-content: center; isko center me kaise laye puchna hai*/
+  padding: 10px;
+}
+
+#list{
+    /* border: 2px solid green; */
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+}
+
+#list ul{
+    width: 100%;
+    /* border: solid 2px white; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style: none;
+}
+
+.card-row1{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+     /* justify-content: space-evenly; */
+    padding: 10px;
+
+    /* padding: 10px; */
+}
+
+.card{
+    /* margin: 17px; */
+    height: 35%;
+    width: 21%;
+    border: 0.5px solid rgba(0, 0, 0, 0.261);
+    border-radius: 11px;
+
+}
+
+.card:hover{
+    border: 1px solid rgb(33, 33, 224);
+}
+
+.img-sec {
+   
+    width: 100%;
+    height: 60%;
+    border-radius: 11px 11px 0 0;
+}
+
+#card-image{
+   
+    width: 100%;
+    height: 100%;
+    border-radius: 11px 11px 0 0;
+
+}
+
+.content {
+    width: 100%;
+    height: 40%;
+    border-radius: 0 0 11px 11px;
+    padding: 7px;
+}
+
+.text-top{
+    height: 60%;
+    font-size: 14px;
+    padding: 5px;
+}
+
+.price{
+     
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.review{
+    background-color: rgb(4, 129, 44);
+    padding: 4px;
+    margin-right: 5px;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+}
+
+.rate{
+    display: flex;
+    justify-content: right;
+    font-size: 20px;
+}
+
+#more-prop{
+    /* border: 2px solid red;
+    background-color: #1668e3; */
+    margin-left: 100px;
+    text-decoration: none;
+    padding: 10px;
+    
+}
+
+#three{
+    /* background-color: yellow; */
+    height: 20%;
+    width: 100%;
+    padding: 30px;
+    
+}
+
+#three ul{
+    /* background-color: white; */
+    height: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    list-style: u;
+}
+
+#three li{
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    width: 25%;
+    height: 100%;
+    /* border: 2px solid black;
+    border-radius: 20px; */
+    gap: 15px;
+    line-height: 25px;
+}
+
+#big-head{
+    height: 600px;
+    width: 100%;
+    /* background-color: aqua; */
+    padding: 30px;
+
+}
+
+#booking{
+    height: 100%;
+    width: 100%;
+    border-radius: 21px;
+    display: flex;
+    align-items: center;
+    
+    background-image: url(./booking.jpg);
+}
+
+#book-now{
+    height: 47%;
+    width: 30%;
+    background-color: white;
+    border-radius: 11px;
+    margin-left: 50px;
+    padding: 21px;
+    
+}
+
+#book-now p{
+    margin: 20px 0px;
+}
+
+#book-now button{
+    background-color: #1668e3;
+    color: white;
+    border-radius: 20px;
+    padding: 10px;
+    border: none;
+
+}
+
+#earn-dad{
+    width: 100%;
+    height: 179px;
+    /* border: 2px solid red; */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#earn{
+    height: 100%;
+    width: 85%;
+    border: 0.5px solid rgba(128, 128, 128, 0.631);
+    margin: 10px 0px;
+    display: flex;
+    
+    border-radius: 21px;
+    /* padding: 20px; */
+}
+
+#image-section{
+    /* border: 2px solid green; */
+    height: 100%;
+    width: 40%;
+    background-image: url(./image-section.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-radius: 21px 0px 0px 21px;
+}
+
+#one-key{
+    width: 55%;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: start  ;
+    justify-content: center;
+    padding-left: 50px;
+    line-height: 40px;
+}
+
+#credit{
+    position: absolute;
+    left: 520px;
+    height: 110px;
+    width: 75px;
+}
+
+#arrow{
+    width: 5%;
+    /* border: 2px solid green; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.lower-row1{
+     width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+     /* justify-content: space-evenly; */
+    padding: 10px;
+
+    /* padding: 10px; */
+}
+
+.lower-cards{
+    margin-top: 50px;
+    /* border: 2px solid black; */
+    height: 70%;
+    width: 27%;
+    border-radius: 20px;
+}
+
+.card-photo{
+    height: 73%;
+    width: 100%;
+   
+}
+
+.lower-image{
+    /* border: 2px solid rebeccapurple; */
+    height: 100%;
+    width: 100%;
+    border-radius: 20px 20px 0 0;
+}
+
+.lower-content{
+    height: 27%;
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+      
+}
+ 
+.lower-content h4{
+    padding: 7px 0;
+}
+
+
+.lower-button{
+    font-size: 12px;
+     width: 90px;
+    height: 35px;
+    background-color: #ebebeb;
+    color: #1668e3;
+    border-radius: 20px;
+    border: 0.5px solid rgba(0, 0, 0, 0.537);
+   
+}
+
+#last-banner{
+   margin-top: 30px;
+    height: 500px;
+    width: 90%;
+    background-image: url(https://forever.travel-assets.com/flex/flexmanager/mediaasset/1387310-0_2-2x.jpg?impolicy=fcrop&w=1400&h=600&q=mediumHigh);
+    margin-left: 70px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+}
+
+#rent{
+    background-color: white;
+    height: 60%;
+    width: 30%;
+     border-radius: 11px;
+    margin-left: 50px;
+    padding: 21px;
+    /* line-height: 40px; */
+}
+
+#rent p{
+    padding: 15px 0;
+}
+
+#lastbtn{
+    border: none;
+    border-radius: 20px;
+    color: white;
+    background-color: #1668e3;
+    padding: 10px;
+}
+
+#qr-whole{
+    padding-top: 30px;
+    /* background-color: #1668e3; */
+    height: 38%;
+    width: 100%;
+    /* border: 2px solid yellow; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#qr{
+    height: 100%;
+    width: 85%;
+    /* border: 2px solid magenta; */
+    border-radius: 21px 0px 0px 21px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#firstpic{
+    /* border: 2px solid blue; */
+    width: 30%;
+    height: 250px;
+    background-image: url(https://a.travel-assets.com/mad-service/footer/vrbo/vrbo_app_lp3.png);
+    background-repeat: no-repeat;
+     border-radius: 21px 0px 0px 21px;
+    
+}
+
+#middle{
+    width: 55%;
+    height: 100%;
+    /* border: 2px solid green; */
+    padding: 20px;
+    
+
+}
+
+#middle ul{
+    line-height: 25px;
+    padding: 20px;
+}
+
+#middle h4{
+    padding-top: 25px;
+
+}
+
+
+#code{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 15%;
+    /* border: 2px solid red; */
+}
+ 
+
+footer{
+    margin-top: 30px;
+    height: 90%;
+    width: 100%;
+    /* border: 2px solid green; */
+
+}
+
+#footer-dad{
+    height: 80%;
+    width: 100%;
+    padding: 20px;
+    /* border: 4px solid rgb(216, 112, 112); */
+}
+
+#vrboo{
+      height: 10%;
+    /* border: 2px solid black; */
+}
+
+#lists{
+    height: 90%;
+    width: 100%;
+    /* border: 2px solid green; */
+    display: flex;
+}
+
+#lists ul{
+    list-style: none;
+    line-height: 30px;
+    font-size: 14px;
+    color: #1668e3;
+}
+
+#lists h4{
+    color: black;
+}
+
+#four{
+    width: 33%;
+    /* border: 2px solid red; */
+    padding: 30px;
+
+}
+
+#five{
+    width: 33%;
+    /* border: 2px solid yellow; */
+    padding: 30px;
+}
+
+#six{
+    width: 33%;
+    padding: 30px;
+}
+
+#khatam{
+    height: 20%;
+    width: 100%;
+    /* border: 2px solid yellow; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    /* position: relative; */
+}
+
+#khatam-btn{
+    position: fixed;
+    bottom: 0px;
+    right: 30px;
+    width: 90px;
+    height: 35px;
+    color: #1668e3;
+    border-radius: 25px;
+    border: 0.5px solid rgba(128, 128, 128, 0.168);
+}
+
+
+
+
